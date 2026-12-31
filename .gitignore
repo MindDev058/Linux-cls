@@ -17,3 +17,6 @@ Thumbs.db
 # Misc
 .env
 *.local
+
+# Backups (gemaakt door updater)
+*.bak
