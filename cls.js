@@ -71,14 +71,6 @@ function showVersion() {
 }
 
 async function checkForUpdates() {
-  var fetch;
-  try {
-    fetch = (await import("node-fetch")).default;
-  } catch (_) {
-    console.error("Update checker requires node-fetch. Install it with: npm install node-fetch");
-    return;
-  }
-
   var url = "https://api.github.com/repos/" + OWNER + "/" + REPO + "/releases/latest";
 
   try {
