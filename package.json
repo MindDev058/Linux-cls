@@ -1,0 +1,24 @@
+{
+  "name": "linux-cls",
+  "version": "1.0.0",
+  "description": "Cross-platform terminal clear command. Use `cls` on Windows, Linux and macOS without thinking about the OS.",
+  "main": "cls.js",
+  "bin": {
+    "cls": "./cls.js"
+  },
+  "scripts": {
+    "start": "node cls.js",
+    "check:update": "node cls.js --check",
+    "update": "node cls.js --update"
+  },
+  "keywords": ["cls", "clear", "terminal", "cross-platform", "command-line"],
+  "author": "your-github-username",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-github-username/Linux-cls.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
