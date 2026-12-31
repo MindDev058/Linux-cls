@@ -30,7 +30,7 @@ try {
 }
 
 const REPO = "Linux-cls";
-const OWNER = "your-github-username";
+const OWNER = "MindDev058";
 
 function clearTerminal() {
   var platform = os.platform();
