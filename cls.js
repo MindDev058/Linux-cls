@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * cls.js - Cross-platform terminal clear command
- *
+ * test versie
  * Works like `cls` on Windows and `clear` on Linux/macOS.
  * Use `cls` everywhere without worrying about the OS.
  *
